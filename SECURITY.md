@@ -3,7 +3,7 @@
 This document provides an overview of security concerns related to nginx
 deployments, focusing on confidentiality, integrity, availability, and the
 implications of configurations and misconfigurations.
-
+    
 ## Reporting a Vulnerability
 
 Please report any vulnerabilities
